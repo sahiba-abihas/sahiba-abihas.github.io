@@ -4,33 +4,35 @@ title: about
 permalink: /about/
 nav: true
 nav_order: 1
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Computer Science at Carnegie Mellon University
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Pittsburgh, PA</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false # includes a list of papers marked as "selected={true}"
+social: false # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Hi, I’m Sahiba! I’m a sophomore studying computer science at **Carnegie Mellon University**. I’m interested in machine learning, computer vision, and robotics, especially how they’re used in space research.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+At CMU, I’m a TA for **02-120, Programming for Scientists**, and I serve on the **SCS Dean’s Student Advisory Council**. Last summer, I was a Software Engineering Intern at **Amazon**, where I built AI tools for the Payment Configuration team.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Before CMU, I did [research in computational astrophysics](https://events.projectboard.world/srs2024/project/165126), using machine learning to model black hole mergers. I also founded [Math Rocks!](https://sites.google.com/chiefscienceofficers.org/mathrocks/home), where I’ve organized free math and puzzle festivals for over 2,000 students. I spoke at the White House’s **YOU Belong in STEM** convening as a representative of the National STEM Festival.
+
+Outside of STEM, I love watching performances, editing videos and learning new instruments!
+
+[Email](mailto:sahibak@andrew.cmu.edu) &nbsp;&nbsp; [GitHub](https://github.com/sahiba-abihas) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sahiba-kaur-78b3a7243)
